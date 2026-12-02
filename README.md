@@ -1,7 +1,9 @@
 <h1 align="center"><b>Hello World, I'm Pedro Costard Oliveira</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Game+Developer..&hearts;++;Web+Developer,;Active+Learner+and+Researcher,;Love+to+learn+new+stuff!..<3"></a>
+  <a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&height=80&lines=Robotics+%26+Autonomous+Systems+(ROS2);Software+Engineering+%7C+C%23%2C+.NET+%26+Unity;Game+Developer+%26+Simulation+Enthusiast;CS+Researcher+%26+AWS+Student+Builder" alt="Typing SVG" />
+</a>
 </p>
 
 <div align="center">

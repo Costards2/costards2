@@ -10,19 +10,17 @@
 
 # 💫 About Me:
 
-Hi! I'm Pedro Costard, and I'm majoring in Information Systems at UNEB, with a passion for technology, storytelling, and creating meaningful interactive experiences.
+Hello! I’m Pedro Costard, an Information Systems undergraduate at UNEB, with a focus on technology, software engineering, and the development of intelligent and interactive systems.
 
-Most of my work is focused on programming and game development, especially using C#, Unity, and .NET. I also have experience with front-end technologies like JavaScript and CSS, and I enjoy combining technical and creative thinking in everything I build.
+Currently, my main focus is on robotics and autonomous systems, working on software development in ROS2 for practical applications and competitions. Alongside this, I bring a solid background in game programming and development with C#, Unity, and .NET, having participated in tech residencies and developed original projects in games, virtual reality, and interactive narratives—experience that now enhances my ability to build simulations and solve complex problems.
 
-I’ve worked as a QA intern at EPRA Games, where I took part in testing, bug fixing, and improving development workflows through organized documentation and teamwork. This experience sharpened my attention to detail, communication skills, and ability to work in agile environments.
+In academia and student leadership, I work as an applied interdisciplinary research fellow, serve as an AWS Student Builder Leader—representing and promoting cloud technologies on campus—and worked as a teaching assistant at UNEB supporting the Data Structures course. Additionally, I regularly present research at computer science, artificial intelligence, and gaming conferences.
 
-I’m also interested in secure coding practices and strive to apply cybersecurity fundamentals in my workflow—from version control and data handling to building reliable and maintainable systems.
+In the industry, I worked as a QA Intern at EPRA Games, contributing to testing, bug fixing, and improving development workflows through organized documentation and agile teamwork. I also work independently providing IT training and instruction.
 
-I'm fluent in English, which allows me to work comfortably with technical documentation, collaborate with international teams, and contribute to projects in global environments.
+I have a strong interest in software architecture, Git-based version control, and secure coding practices, applying cybersecurity fundamentals to build reliable, efficient, and sustainable systems.
 
-In addition, I have a solid understanding of software architecture, Git-based version control, and collaborative workflows. I'm comfortable working independently or as part of a team, and I’m always looking to learn, grow, and contribute to projects that make an impact.
-
-Whether I’m building systems, solving problems, or crafting engaging experiences, I’m driven by curiosity and the desire to turn ideas into something real.
+I am fluent in English, which allows me to navigate technical documentation, collaborate with international teams, and contribute to projects in global environments. Whether programming autonomous robots, developing simulations, or creating interactive experiences, I am driven by curiosity and the desire to turn ideas into reality.
 
 
 ## 🌐 Socials:

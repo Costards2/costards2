@@ -23,7 +23,7 @@ I also have prior industry experience as a **Quality Assurance Tester at EPRA Ga
 I have a strong interest in software architecture, Git-based version control, and secure coding practices, applying cybersecurity fundamentals to build reliable, efficient, and sustainable systems. Fluent in English, I easily navigate technical documentation and collaborate in global environments.
 
 ## 🏆 Awards & Highlights
-- **1st Place** — **SBGames 2026**
+- **1st Place** — **SBGames 2026** (*Education Track, Poster*)
 - **Awarded Oral Presentation** — **JAPEX 2026 (UNEB)** — *Uso de drones para visualização autônoma de correntes de retorno na costa de Salvador - BA*
 - **Bahia RT (Robotics Team)** — Competitor at **CBR Petrobras 2026** and contributor to an award-winning team with multiple titles
 
